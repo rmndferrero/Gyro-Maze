@@ -1,0 +1,10 @@
+# ninja log v5
+121	5007	7952843130986683	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	4f6e92a9f5f0f8ae
+88	5045	7952843131078325	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	7a142a9770977cbd
+42	5058	7952843132089112	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	ce55dbd6d9fd35b6
+167	5197	7952843132513775	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	f019ea4efd162edb
+2	5390	7952843135589498	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	f29613d6dcbfa70f
+143	5784	7952843139570757	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	3151b9f5f2260b06
+65	5989	7952843141570218	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8c124418d7ac9396
+21	6323	7952843144927761	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	f5666ab7634afb8f
+6324	6604	7952843147840624	C:/Users/admin/Mobile Gyro Maze/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2k515f51/obj/arm64-v8a/libgame.so	dd742de57981b471

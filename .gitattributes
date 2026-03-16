@@ -1,0 +1,20 @@
+# Set default behavior
+* text=auto
+
+# Unity YAML files
+*.mat merge=unityyamlmerge eol=lf
+*.anim merge=unityyamlmerge eol=lf
+*.unity merge=unityyamlmerge eol=lf
+*.prefab merge=unityyamlmerge eol=lf
+*.physicsMaterial2D merge=unityyamlmerge eol=lf
+*.physicMaterial merge=unityyamlmerge eol=lf
+*.asset merge=unityyamlmerge eol=lf
+*.meta eol=lf
+*.controller merge=unityyamlmerge eol=lf
+
+# Standard text files
+*.cginc text eol=lf
+*.shader text eol=lf
+*.cs text diff=csharp eol=lf
+*.sln text eol=crlf
+*.csproj text eol=crlf
